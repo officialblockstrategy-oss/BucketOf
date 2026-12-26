@@ -1,0 +1,14 @@
+{
+	"required": true,
+	"package": "com.bucketof.mixin",
+	"compatibilityLevel": "JAVA_25",
+	"mixins": [
+		"DispenserBlockMixin",
+		"EnderDragonMixin",
+		"HopperBlockEntityMixin",
+		"LithiumHopperHelperMixin"
+	],
+	"injectors": {
+		"defaultRequire": 1
+	}
+}
