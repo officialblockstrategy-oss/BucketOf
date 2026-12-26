@@ -1,0 +1,36 @@
+{
+	"schemaVersion": 1,
+	"id": "bucketof",
+	"version": "${version}",
+	"name": "Bucket of",
+	"description": "Pick up mobs with a bucket and put them down again.",
+	"authors": [
+		"You"
+	],
+	"license": "MIT",
+	"icon": "assets/bucketof/icon.png",
+	"environment": "*",
+	"entrypoints": {
+		"main": [
+			"com.bucketof.BucketOf"
+		],
+		"client": [
+			"com.bucketof.BucketOfClient"
+		],
+		"modmenu": [
+			"com.bucketof.BucketOfModMenu"
+		]
+	},
+	"mixins": [
+		"bucketof.mixins.json"
+	],
+	"suggests": {
+		"modmenu": "*"
+	},
+	"depends": {
+		"fabricloader": ">=0.18.0",
+		"minecraft": "~1.21.11",
+		"java": ">=21",
+		"fabric-api": "*"
+	}
+}
